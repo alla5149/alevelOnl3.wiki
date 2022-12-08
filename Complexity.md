@@ -5,6 +5,8 @@
 * Best case time complexity: O(1)
 * Space complexity: O(1)
 
+![Complexity](https://files.codingninjas.in/article_images/time-space-complexity-of-searching-algorithms-0-1644738992.jpg)
+
 **Time Complexity**
 
 **Worst-Case**
