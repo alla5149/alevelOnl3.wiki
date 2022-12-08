@@ -11,5 +11,7 @@ Therefore, in order for this algorithm to work, it is necessary:
 * Traverse the sorted array and jump elements based on calculated block size.
 * Perform linear search when the current value is greater than the given value.
 * Return the index of the element once a match is found.
+
 Here’s a visual representation of how Jump Search works:
+
 ![Visual jump search in java](https://stackabuse.s3.amazonaws.com/media/jump-search-in-java-1.gif)
