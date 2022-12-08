@@ -46,7 +46,7 @@ public class JumpSearchAlgorithm {
 
 ```
 
-That being said, let's implement Jump Search. There are two approaches that you can take, without a real "winner" between these two - the iterative and recursive implementation. Choosing between these two is up to you and unless you're working on insanely huge datasets, there shouldn't be a difference in performance. Recursion leads to higher processor/memory space usage but is typically cleaner to read and write.
+In addition to the classic implementation, there are two approaches that you can take, without a real "winner" between these two - the iterative and recursive implementation. Choosing between these two is up to you and unless you're working on insanely huge datasets, there shouldn't be a difference in performance. Recursion leads to higher processor/memory space usage but is typically cleaner to read and write.
 
 Then again, if you're working on really big datasets, you'd probably use a more efficient, optimized search algorithms.
 
