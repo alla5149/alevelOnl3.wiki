@@ -78,7 +78,8 @@ public static int jumpSearch(int[] arrayToSearch, int element) {
 First off, we've calculated the block size. Generally, a square root of the array's length is a good size to choose. This is further explained in the Big-O Analysis section. Searching through a block like this, in the end, will also be cheap for an algorithm like Linear Search.
 
 Since the array is sorted, if our target element's value is greater than the value of the current element, then the target element surely cannot be inside the current block. So we jump to the next block and compare the target element with the new block’s last index element value.
-This jump is repeated until the block that contains the target element is found.
+
+> This jump is repeated until the block that contains the target element is found.
 
 If the target element is no longer greater than the value of the last element in a block, then it has to be inside the block if it exists at all.
 So we will find the accurate position of the target element using Linear Search
@@ -118,6 +119,6 @@ Recursively performing a Jump Search works in the same way. We just call the met
 We need the use of an initializer method to make some initial calculations. Namely, the optimum block size and the last index of the very first block.
 Thereafter, for as long as our target element is greater than the current block’s last index element value, we recursively call Jump Search method passing the parameters of the subsequent block to it.
 
-This recursion ends once the block containing the target element was found, or if the array end was reached eventually
+>This recursion ends once the block containing the target element was found, or if the array end was reached eventually
 In case such a target block was found, we perform a Linear Search on it to find the position of the target element.
 
