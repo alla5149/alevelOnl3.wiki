@@ -51,7 +51,7 @@ The best-case time complexity is O(1). It occurs when the element to be searched
 
 This algorithm’s space complexity is O(1) because it doesn’t require any data structure other than temporary variables.
 
-###Implementing Jump Search in Java
+### Implementing Jump Search in Java
 
 The classic implementation of a Jump search in Java is as follows:
 * declaring and initializing the sorted array arr and search element ele.
