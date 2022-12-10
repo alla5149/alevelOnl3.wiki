@@ -3,7 +3,7 @@
 Jump search algorithm is used for searching an element in a sorted array. The jump search or block search searches an element into a sorted array by skipping/jumping ahead by a fixed number of elements in each step. In this way, jump search checks fewer elements than linear search.
 Jump search algorithm performs better than linear search but not better than binary search, and this works only on sorted arrays.
 
-**Contents**
+**Contents:**
 * [How does Jump Search work?](https://github.com/alla5149/alevelOnl3/wiki#how-does-jump-search-work)
 * [Complexity](https://github.com/alla5149/alevelOnl3/wiki#complexity)
 * [Implementing Jump Search in Java](https://github.com/alla5149/alevelOnl3/wiki#implementing-jump-search-in-java)
