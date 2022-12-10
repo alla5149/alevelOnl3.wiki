@@ -4,7 +4,7 @@ Jump search algorithm is used for searching an element in a sorted array. The ju
 Jump search algorithm performs better than linear search but not better than binary search, and this works only on sorted arrays.
 
 **Contents**
-* How does Jump Search work?
+* [How does Jump Search work?](https://github.com/alla5149/alevelOnl3/wiki#how-does-jump-search-work)
 * Complexity
 * Implementing Jump Search in Java
 
