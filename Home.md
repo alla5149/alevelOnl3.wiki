@@ -5,8 +5,8 @@ Jump search algorithm performs better than linear search but not better than bin
 
 **Contents**
 * [How does Jump Search work?](https://github.com/alla5149/alevelOnl3/wiki#how-does-jump-search-work)
-* Complexity
-* Implementing Jump Search in Java
+* [Complexity](https://github.com/alla5149/alevelOnl3/wiki#complexity)
+* [Implementing Jump Search in Java](https://github.com/alla5149/alevelOnl3/wiki#implementing-jump-search-in-java)
 
 # How does Jump Search work?
 
